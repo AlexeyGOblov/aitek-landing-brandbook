@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "project": {
+    "title": "Брендбук и дизайн-код лендингов АйТек",
+    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-kcod-brandbook",
+    "mode": "всё в 1 чате",
+    "language": "русский",
+    "created": "2026-12-07"
+  },
+  "skill": {
+    "name": "aitek-landing-brandbook",
+    "category": null,
+    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-kcod-brandbook\\.agents\\skills\\aitek-landing-brandbook",
+    "version": "0.1.0",
+    "shell": "Codex"
+  },
+  "models": {
+    "session": null,
+    "strongest": null,
+    "acceptor": null
+  },
+  "budget": {
+    "per_result": null,
+    "build_limit": "без отдельных платных сервисов в этой пробе",
+    "currency": null,
+    "spent_known": 0,
+    "unknown_spend": []
+  },
+  "people_data": {
+    "present": null,
+    "cloud_allowed": null
+  },
+  "acceptance": {
+    "max_rounds": 3,
+    "channel": "отдельная сессия по доступности"
+  },
+  "autonomy": {
+    "parts": [
+      "бриф",
+      "источники",
+      "брендбук",
+      "дизайн-код",
+      "приёмка",
+      "выдача"
+    ],
+    "launch": "по запросу",
+    "limit_per_run": 1,
+    "deliver_to": "папка конкретной страницы или указанная папка результата",
+    "inputs_from": "бриф и проверенные источники",
+    "collect_feedback": null
+  },
+  "review": {
+    "frequency": null,
+    "max_changes": null,
+    "metrics": [
+      "время до выдачи",
+      "круги приёмки",
+      "повторяющиеся причины замечаний"
+    ],
+    "last": null,
+    "processed": null
+  },
+  "rollback": null
+}
