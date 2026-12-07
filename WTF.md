@@ -1,4 +1,4 @@
-Путь: E:\OBLOV PROJECTS\SKILLS\aitek-kcod-brandbook
+Путь: E:\OBLOV PROJECTS\SKILLS\aitek-landing-brandbook
 
 # Карта проекта навыка «Брендбук и дизайн-код лендингов АйТек»
 

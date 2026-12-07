@@ -2,7 +2,7 @@
   "format": 1,
   "project": {
     "title": "Брендбук и дизайн-код лендингов АйТек",
-    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-kcod-brandbook",
+    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-landing-brandbook",
     "mode": "всё в 1 чате",
     "language": "русский",
     "created": "2026-12-07"
@@ -10,7 +10,7 @@
   "skill": {
     "name": "aitek-landing-brandbook",
     "category": null,
-    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-kcod-brandbook\\.agents\\skills\\aitek-landing-brandbook",
+    "path": "E:\\OBLOV PROJECTS\\SKILLS\\aitek-landing-brandbook\\.agents\\skills\\aitek-landing-brandbook",
     "version": "0.1.0",
     "shell": "Codex"
   },
