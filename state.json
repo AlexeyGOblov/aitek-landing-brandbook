@@ -15,24 +15,26 @@
     "shell": "Codex"
   },
   "models": {
-    "session": null,
-    "strongest": null,
+    "session": "gpt-6.2-sol",
+    "strongest": "gpt-6.2-sol",
     "acceptor": null
   },
   "budget": {
-    "per_result": null,
-    "build_limit": "без отдельных платных сервисов в этой пробе",
+    "per_result": "первые пробы в пределах текущего доступа к Codex",
+    "build_limit": "без отдельных платных сервисов для первых проб",
     "currency": null,
     "spent_known": 0,
-    "unknown_spend": []
+    "unknown_spend": [
+      "Проба 0.1.0: расход лимита модели не измерялся"
+    ]
   },
   "people_data": {
     "present": null,
-    "cloud_allowed": null
+    "cloud_allowed": false
   },
   "acceptance": {
     "max_rounds": 3,
-    "channel": "отдельная сессия по доступности"
+    "channel": null
   },
   "autonomy": {
     "parts": [
