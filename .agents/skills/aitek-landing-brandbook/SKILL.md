@@ -3,7 +3,7 @@ name: aitek-landing-brandbook
 description: "Брендбук и дизайн-код отдельного лендинга АйТек"
 license: Proprietary
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Алексей Облов"
   hermes:
     tags: [aitek, brandbook, landing-page]

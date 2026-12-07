@@ -5,7 +5,7 @@
 ## Проект
 
 - Работа - готовить брендбук и дизайн-код одной продуктовой или сервисной страницы aitek.ru по брифу и подтверждённым источникам.
-- Режим - всё в 1 чате по умолчанию, русский язык. Навык `aitek-landing-brandbook` 0.1.0 для Codex. [Пакет навыка](.agents/skills/aitek-landing-brandbook/SKILL.md) · [Вход для дизайна и реализации страницы](DESIGN.md).
+- Режим - всё в 1 чате по умолчанию, русский язык. Навык `aitek-landing-brandbook` 0.1.1 для Codex. [Пакет навыка](.agents/skills/aitek-landing-brandbook/SKILL.md) · [Вход для дизайна и реализации страницы](DESIGN.md).
 - Основание - [поручение Алексея](sources/00-owner.md). Пример КЦОД сохранён в [исходной витрине](index.html). [Источники](sources/README.md).
 - Результат первой пробы - [брендбук](artifacts/07-progon/setevaya-infrastruktura/BRANDBOOK.md) и [дизайн-код](artifacts/07-progon/setevaya-infrastruktura/DESIGN.md).
 
